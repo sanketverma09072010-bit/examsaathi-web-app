@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "name": "sanket",
+      "email": "sanketverma09072010@gmail.com",
+      "exam": "GATE CSE",
+      "passwordHash": "591e9f86fca0298a85656ca79b8b8091adb6aff95057b5214e824bbc4c20acc3"
+    }
+  ],
+  "sessions": {
+    "4d15ac7ab1290880a85e46bf1d7f7613c95cf45d05086e7f": "sanketverma09072010@gmail.com"
+  },
+  "savedNotes": {},
+  "testHistory": [],
+  "doubts": [
+    {
+      "id": "d1",
+      "authorEmail": "ananya@demo.com",
+      "authorName": "Ananya Verma",
+      "exam": "GATE CSE",
+      "title": "Difference between Thrashing and Belady’s Anomaly in OS?",
+      "body": "I often confuse these two virtual memory concepts during mock tests. Can someone explain in simple terms?",
+      "createdAt": "2 days ago",
+      "upvotes": 6,
+      "upvotedBy": [],
+      "resolved": true,
+      "replies": [
+        {
+          "authorName": "Rohan Mehta",
+          "text": "Thrashing happens when the system spends more time swapping pages than executing processes due to low frames. Belady’s Anomaly is specific to FIFO where increasing frames unexpectedly increases page faults.",
+          "time": "1 day ago"
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "authorEmail": "kabir@demo.com",
+      "authorName": "Kabir Singh",
+      "exam": "Banking / RBI",
+      "title": "How does an increase in Repo Rate control inflation?",
+      "body": "If RBI raises the Repo Rate, how does it affect common borrowers and inflation?",
+      "createdAt": "1 day ago",
+      "upvotes": 4,
+      "upvotedBy": [],
+      "resolved": false,
+      "replies": [
+        {
+          "authorName": "Priya Nair",
+          "text": "Higher Repo Rate makes borrowing costlier for commercial banks, so they raise loan interest rates. Less borrowing reduces money supply and demand, cooling down inflation.",
+          "time": "18 hours ago"
+        }
+      ]
+    }
+  ]
+}
